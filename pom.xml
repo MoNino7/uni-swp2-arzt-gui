@@ -23,7 +23,7 @@
     <repositories>
         <repository>
             <id>gitlab-maven</id>
-            <url>https://gitlab.nt.fh-koeln.de/gitlab/api/v4/groups/11612/-/packages</url>
+            <url>https://gitlab.nt.fh-koeln.de/gitlab/api/v4/groups/11612/-/packages/maven</url>
         </repository>
     </repositories>
     <distributionManagement>
